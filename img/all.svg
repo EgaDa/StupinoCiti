@@ -1,0 +1,13 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Arrow">
+<circle id="Ellipse 4" cx="20" cy="20" r="20" fill="#ECF8F8"/>
+<g id="Arrow_2" clip-path="url(#clip0_0_59)">
+<path id="Vector" d="M18.2703 15.8029L23.138 17.034L12.5725 23.134L13.5725 24.866L24.138 18.766L22.7703 23.5971L24.7694 24.0596L26.9289 16L18.8694 13.8405L18.2703 15.8029Z" fill="#244C4F"/>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_0_59">
+<rect width="16" height="16" fill="white" transform="translate(28 28) rotate(-180)"/>
+</clipPath>
+</defs>
+</svg>

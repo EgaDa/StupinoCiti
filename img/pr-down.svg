@@ -1,0 +1,15 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Arrow">
+<circle id="Ellipse 4" cx="20" cy="20" r="20" fill="#ECF8F8"/>
+<g id="Download" clip-path="url(#clip0_0_5)">
+<path id="Vector" d="M24.5675 19.5L20.0675 24L15.5675 19.5" stroke-width="2" stroke-miterlimit="10" stroke="#244C4F"/>
+<path id="Vector_2" d="M20.0675 12V24" stroke-width="2" stroke-miterlimit="10" stroke="#244C4F"/>
+<path id="Vector_3" d="M15.5 27.25H24.5" stroke-width="2" stroke-miterlimit="10" stroke="#244C4F"/>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_0_5">
+<rect width="16" height="16" fill="white" transform="translate(12 12)"/>
+</clipPath>
+</defs>
+</svg>

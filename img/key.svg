@@ -1,0 +1,15 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Arrow">
+<circle id="Ellipse 4" cx="20" cy="20" r="20" fill="#244C4F"/>
+<g id="Key" clip-path="url(#clip0_0_8)">
+<g id="Vector">
+</g>
+<path id="Vector_2" d="M20.65 18C19.825 15.67 17.61 14 15 14C11.685 14 9 16.685 9 20C9 23.315 11.685 26 15 26C17.61 26 19.825 24.33 20.65 22H25V26H29V22H31V18H20.65ZM15 22C13.895 22 13 21.105 13 20C13 18.895 13.895 18 15 18C16.105 18 17 18.895 17 20C17 21.105 16.105 22 15 22Z" fill="white"/>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_0_8">
+<rect width="24" height="24" fill="white" transform="translate(8 8)"/>
+</clipPath>
+</defs>
+</svg>
